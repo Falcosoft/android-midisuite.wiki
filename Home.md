@@ -9,7 +9,7 @@ The following new features are added so far:
 Landscape mode of MIDI Keyboard:
 ![Landscape mode of MIDI Keyboard](https://github.com/Falcosoft/android-midisuite/blob/master/MidiKeyboard/src/main/Screenshot_20181126-014013.png)
 
-Landscape mode of MIDI Keyboard:
+Portrait mode of MIDI Keyboard:
 ![Portrait mode of MIDI Keyboard](https://github.com/Falcosoft/android-midisuite/blob/master/MidiKeyboard/src/main/Screenshot_20181126-014304.png)
 
 
