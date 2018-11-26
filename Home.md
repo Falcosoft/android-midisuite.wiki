@@ -6,12 +6,11 @@ The following new features are added so far:
 2. Modified Program Change control mechanism (Spinner instead of Buttons) and added GM melodic/drum program names.
 3. App is set to Full screen for bigger usable space.
 
-![Portrait mode of MIDI Keyboard](https://github.com/Falcosoft/android-midisuite/blob/master/MidiKeyboard/src/main/Screenshot_20181126-014304.png)
-
+Landscape mode of MIDI Keyboard:
 ![Landscape mode of MIDI Keyboard](https://github.com/Falcosoft/android-midisuite/blob/master/MidiKeyboard/src/main/Screenshot_20181126-014013.png)
 
-
-
+Landscape mode of MIDI Keyboard:
+![Portrait mode of MIDI Keyboard](https://github.com/Falcosoft/android-midisuite/blob/master/MidiKeyboard/src/main/Screenshot_20181126-014304.png)
 
 
 
